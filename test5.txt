@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 checking capabilities
+=======
+nothing is impossible
+>>>>>>> c9a68e6488d5812cfc3a10fe6a5d24cd8add4d86
